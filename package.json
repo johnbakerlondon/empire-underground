@@ -1,0 +1,15 @@
+{
+  "name": "empire-underground",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Empire Underground — a night street-racing game in a procedural New York-style island city. Three.js + Vite.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "models": "node tools/gen_car_obj.mjs"
+  },
+  "devDependencies": { "vite": "^8.4.5" },
+  "dependencies": { "jolt-physics": "1.1.2", "three": "^0.188.0" }
+}
